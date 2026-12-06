@@ -1,0 +1,110 @@
+@font-face {
+    font-family: "Inter";
+    src: url("./assets/fonts/static/Inter-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "InterBold";
+    src: url("./assets/fonts/static/Inter-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "InterExtraBold";
+    src: url("./assets/fonts/static/Inter-ExtraBold.ttf") format("truetype");
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 93.75%; /*15px*/
+}
+
+body {
+    line-height: 1.5;
+    font-family: "Inter", sans-serif;
+}
+
+button {
+    all: unset;
+    cursor: pointer;
+    display: inline-block;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul,
+li {
+    list-style: none;
+}
+
+h1,
+h2,
+h3 {
+    line-height: 1.1;
+    font-family: "InterBold";
+}
+
+h4 {
+    font-family: "InterExtraBold";
+}
+
+img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+.wrapper {
+    padding: 0 1rem;
+    width: 100%;
+    max-width: calc((1200 / 16) * 1rem);
+    margin: 0 auto;
+}
+
+/* typography */
+
+.heading-1 {
+    font-size: clamp(2.75rem, calc(1.25rem + 2.5vw), 4rem);
+}
+
+.heading-2 {
+    font-size: clamp(2.25rem, calc(1.125rem + 2.5vw), 3rem);
+}
+
+.heading-3 {
+    font-size: clamp(1.75rem, calc(1.25rem + 2.5vw), 2.75rem);
+}
+
+.heading-4,
+h4 {
+    font-size: clamp(1rem, calc(1rem + 2vw), 1.5rem);
+}
+
+.text {
+    font-size: clamp(0.875rem, calc(1rem + 2vw), 1.115rem);
+}
+
+/* header */
+.main-header {
+    border: 1px solid red;
+    display: grid;
+    grid-template-columns: max-content max-content;
+    padding-block: 1rem;
+}

@@ -13,6 +13,7 @@
         />
 
         <title>Frontend Mentor | News homepage</title>
+        <link rel="stylesheet" href="styles.css" />
     </head>
     <body>
         <header id="header" class="main-header">
@@ -37,92 +38,96 @@
                 </nav>
             </div>
         </header>
-        <main class="main-wrapper">
-            <section id="hero" class="hero">
-                <div class="img-container">
-                    <img
-                        src="./assets/images/image-web-3-desktop.jpg"
-                        alt="web 3 image"
-                    />
-                </div>
-                <h1 class="heading-1">The Bright Future of Web 3.0?</h1>
-                <p class="text">
-                    We dive into the next evolution of the web that claims to
-                    put the power of the platforms back into the hands of the
-                    people. But is it really fulfilling its promise?
-                </p>
-                <button class="btn">read more</button>
-            </section>
-            <aside class="news-aside">
-                <h2 class="heading-2">New</h2>
-                <ul class="news-list">
-                    <li class="news-item">
-                        <h4 class="heading-4">Hydrogen VS Electric Cars</h4>
-                        <p class="text">
-                            Will hydrogen-fueled cars ever catch up to EVs?
-                        </p>
-                    </li>
-
-                    <li class="news-item">
-                        <h4 class="heading-4">The Downsides of AI Artistry</h4>
-                        <p class="text">
-                            What are the possible adverse effects of on-demand
-                            AI image generation?
-                        </p>
-                    </li>
-
-                    <li class="news-item">
-                        <h4 class="heading-4">Is VC Funding Drying Up?</h4>
-                        <p class="text">
-                            Private funding by VC firms is down 50% YOY. We take
-                            a look at what that means.
-                        </p>
-                    </li>
-                </ul>
-            </aside>
-            <section class="highlights">
-                <div class="highlight">
+        <main>
+            <div class="wrapper main-grid-wrapper">
+                <section id="hero" class="hero">
                     <div class="img-container">
                         <img
-                            src="./assets/images/image-retro-pcs.jpg"
-                            alt="retro laptops"
+                            src="./assets/images/image-web-3-desktop.jpg"
+                            alt="web 3 image"
                         />
                     </div>
-                    <h3 class="heading-3">01</h3>
-                    <h4>Reviving Retro PCs</h4>
+                    <h1 class="heading-1">The Bright Future of Web 3.0?</h1>
                     <p class="text">
-                        What happens when old PCs are given modern upgrades?
+                        We dive into the next evolution of the web that claims
+                        to put the power of the platforms back into the hands of
+                        the people. But is it really fulfilling its promise?
                     </p>
-                </div>
+                    <button class="btn">read more</button>
+                </section>
+                <aside class="news-aside">
+                    <h2 class="heading-2">New</h2>
+                    <ul class="news-list">
+                        <li class="news-item">
+                            <h4 class="heading-4">Hydrogen VS Electric Cars</h4>
+                            <p class="text">
+                                Will hydrogen-fueled cars ever catch up to EVs?
+                            </p>
+                        </li>
 
-                <div class="highlight">
-                    <div class="img-container">
-                        <img
-                            src="./assets/images/image-top-laptops.jpg"
-                            alt="older laptops"
-                        />
-                    </div>
-                    <h3 class="heading-3">02</h3>
-                    <h4>Top 10 Laptops of 2022</h4>
-                    <p class="text">
-                        Our best picks for various needs and budgets.
-                    </p>
-                </div>
+                        <li class="news-item">
+                            <h4 class="heading-4">
+                                The Downsides of AI Artistry
+                            </h4>
+                            <p class="text">
+                                What are the possible adverse effects of
+                                on-demand AI image generation?
+                            </p>
+                        </li>
 
-                <div class="highlight">
-                    <div class="img-container">
-                        <img
-                            src="./assets/images/image-gaming-growth.jpg"
-                            alt="gaming controller"
-                        />
+                        <li class="news-item">
+                            <h4 class="heading-4">Is VC Funding Drying Up?</h4>
+                            <p class="text">
+                                Private funding by VC firms is down 50% YOY. We
+                                take a look at what that means.
+                            </p>
+                        </li>
+                    </ul>
+                </aside>
+                <section class="highlights">
+                    <div class="highlight">
+                        <div class="img-container">
+                            <img
+                                src="./assets/images/image-retro-pcs.jpg"
+                                alt="retro laptops"
+                            />
+                        </div>
+                        <h3 class="heading-3">01</h3>
+                        <h4>Reviving Retro PCs</h4>
+                        <p class="text">
+                            What happens when old PCs are given modern upgrades?
+                        </p>
                     </div>
-                    <h3 class="heading-3">03</h3>
-                    <h4>The Growth of Gaming</h4>
-                    <p class="text">
-                        How the pandemic has sparked fresh opportunities.
-                    </p>
-                </div>
-            </section>
+
+                    <div class="highlight">
+                        <div class="img-container">
+                            <img
+                                src="./assets/images/image-top-laptops.jpg"
+                                alt="older laptops"
+                            />
+                        </div>
+                        <h3 class="heading-3">02</h3>
+                        <h4>Top 10 Laptops of 2022</h4>
+                        <p class="text">
+                            Our best picks for various needs and budgets.
+                        </p>
+                    </div>
+
+                    <div class="highlight">
+                        <div class="img-container">
+                            <img
+                                src="./assets/images/image-gaming-growth.jpg"
+                                alt="gaming controller"
+                            />
+                        </div>
+                        <h3 class="heading-3">03</h3>
+                        <h4>The Growth of Gaming</h4>
+                        <p class="text">
+                            How the pandemic has sparked fresh opportunities.
+                        </p>
+                    </div>
+                </section>
+            </div>
         </main>
         <footer class="attribution">
             Challenge by
