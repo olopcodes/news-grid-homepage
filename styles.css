@@ -22,6 +22,28 @@
     font-display: swap;
 }
 
+:root {
+    --color-orange: hsl(35, 77%, 62%);
+    --color-red: hsl(5, 85%, 63%);
+    --color-off-white: hsl(36, 100%, 99%);
+    --color-gray-blue: hsl(233, 8%, 79%);
+    --color-dark-gray-blue: hsl(236, 13%, 42%);
+    --color-very-dark-blue: hsl(240, 100%, 5%);
+
+    --space-2xs: 0.25rem;
+    --space-xs: 0.5rem;
+    --space-sm: 0.75rem;
+    --space-base: 1rem;
+    --space-md: 1.5rem;
+    --space-lg: 2.5rem;
+    --space-xl: 4rem;
+    --space-2xl: 5rem;
+    --space-3xl: 6rem;
+
+    --tablet-size: calc((768 / 16) * 1rem);
+    --desktop-size: calc((1200 / 16) * 1rem);
+}
+
 *,
 *::before,
 *::after {
@@ -37,6 +59,8 @@ html {
 body {
     line-height: 1.5;
     font-family: "Inter", sans-serif;
+    background-color: var(--color-off-white);
+    color: var(--color-very-dark-blue);
 }
 
 button {
@@ -72,24 +96,26 @@ img {
 }
 
 .wrapper {
-    padding: 0 1rem;
+    padding: 0 var(--space-base);
     width: 100%;
-    max-width: calc((1200 / 16) * 1rem);
+    max-width: var(--desktop-size);
     margin: 0 auto;
 }
 
 /* typography */
 
 .heading-1 {
-    font-size: clamp(2.75rem, calc(1.25rem + 2.5vw), 4rem);
+    font-size: clamp(2.75rem, calc(1.25rem + 2.5vw), 4.25rem);
 }
 
 .heading-2 {
     font-size: clamp(2.25rem, calc(1.125rem + 2.5vw), 3rem);
+    color: var(--color-orange);
 }
 
 .heading-3 {
     font-size: clamp(1.75rem, calc(1.25rem + 2.5vw), 2.75rem);
+    color: var(--color-red);
 }
 
 .heading-4,
@@ -97,14 +123,168 @@ h4 {
     font-size: clamp(1rem, calc(1rem + 2vw), 1.5rem);
 }
 
-.text {
+.text,
+.nav-link {
     font-size: clamp(0.875rem, calc(1rem + 2vw), 1.115rem);
+}
+
+.logo {
+    width: 4rem;
+    /* height: 4rem; */
+}
+
+/* button */
+#menu-btn {
+    /* display: block; */
+}
+
+.btn {
+    background-color: var(--color-red);
+    padding: var(--space-base) var(--space-md);
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--color-off-white);
+}
+
+.btn:hover,
+.btn:focus-within {
+    background-color: var(--color-orange);
+    color: var(--color-very-dark-blue);
+}
+
+/* nav */
+
+nav {
+    display: none;
+}
+
+.nav-link {
+    text-transform: capitalize;
+    font-weight: 600;
+    color: inherit;
+    letter-spacing: 0.5px;
+}
+
+.nav-link:hover,
+.nav-link:focus-within {
+    color: var(--color-orange);
+}
+
+.nav-list {
+    /* display: grid; */
+    /* grid-template-columns: repeat(5, 1fr); */
+    /* gap: var(--space-base); */
+
+    @media (width > calc((768 / 16) * 1rem)) {
+        grid-template-columns: repeat(5, max-content);
+    }
 }
 
 /* header */
 .main-header {
-    border: 1px solid red;
+    padding-block: var(--space-md);
+}
+
+.main-header .wrapper {
     display: grid;
-    grid-template-columns: max-content max-content;
-    padding-block: 1rem;
+    grid-template-columns: 1fr auto;
+    gap: var(--space-md);
+    justify-content: space-between;
+    align-items: center;
+
+    @media (width > calc((768 / 16) * 1rem)) {
+        grid-template-columns: max-content max-content;
+    }
+}
+
+/* main wrapper */
+.main-grid-wrapper {
+    display: grid;
+    gap: var(--space-2xl);
+    margin-block-end: var(--space-2xl);
+}
+
+/* hero */
+.hero {
+    display: grid;
+    gap: var(--space-md);
+    justify-items: start;
+}
+
+.hero .img-container {
+    min-height: calc((300 / 16) * 1rem);
+}
+
+.hero .img-container img {
+    height: 100%;
+}
+
+/* news side */
+.news-aside {
+    background-color: var(--color-very-dark-blue);
+
+    padding: var(--space-lg) var(--space-md);
+
+    display: grid;
+    gap: var(--space-base);
+}
+
+.news-list {
+    display: grid;
+    gap: var(--space-base);
+}
+
+.news-list li {
+    padding-block-end: var(--space-lg);
+}
+
+.news-list li:not(:last-of-type) {
+    border-bottom: 1.2px solid rgba(255, 255, 255, 0.3);
+}
+
+.news-list h4 {
+    color: var(--color-off-white);
+    margin-block-end: var(--space-xs);
+}
+
+.news-list .text {
+    color: var(--color-gray-blue);
+}
+
+/* highlights */
+.highlights {
+    display: grid;
+    gap: var(--space-lg);
+}
+
+.highlight {
+    display: grid;
+    grid-template-columns: calc((150 / 16) * 1rem) 1fr;
+    column-gap: var(--space-base);
+}
+
+.highlight .img-container {
+    grid-row: span 3;
+}
+
+.highlight .img-container img {
+    height: 100%;
+}
+
+/* proud of this right here */
+.highlight .img-container ~ * {
+    grid-column: 2 / -1;
+}
+
+footer {
+    background-color: var(--color-very-dark-blue);
+    padding: var(--space-sm);
+    color: var(--color-gray-blue);
+    text-align: center;
+
+    a {
+        color: inherit;
+        text-decoration: underline;
+    }
 }
